@@ -4,15 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#f5f1ea">
+<meta name="theme-color" content="#f2f8f4">
 <title>Carewell Homoeo Clinic (sample preview)</title>
-<link rel="preload" href="../../assets/fonts/fraunces-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/bricolage-grotesque-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>@font-face{font-family:"Figtree";src:url("../../assets/fonts/figtree-latin-400-normal.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
 @font-face{font-family:"Figtree";src:url("../../assets/fonts/figtree-latin-600-normal.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
-@font-face{font-family:"Fraunces";src:url("../../assets/fonts/fraunces-latin-600-normal.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
-@font-face{font-family:"Fraunces";src:url("../../assets/fonts/fraunces-latin-400-italic.woff2") format("woff2");font-weight:400;font-style:italic;font-display:swap}
-:root{--paper:#f5f1ea;--ink:#14302c;--muted:#4b5f59;--accent:#2d6a5e;--on-accent:#ffffff;--line:#d9d2c5;--tint:#e6efe9;--band:#14302c;--on-band:#f1f5f2;--band-muted:#b8cbc3;--hero-accent:#2d6a5e;
---display:"Fraunces",ui-serif,Georgia,serif;--body:"Figtree",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--track:-0.02em;--wrap:70rem;--pad:clamp(1.25rem,5vw,2.5rem)}
+@font-face{font-family:"Bricolage Grotesque";src:url("../../assets/fonts/bricolage-grotesque-latin-600-normal.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
+:root{--paper:#f2f8f4;--ink:#123020;--muted:#4d6a5a;--accent:#1e7646;--on-accent:#ffffff;--line:#ceded5;--tint:#dbf0e4;--band:#123020;--on-band:#f2f8f4;--band-muted:#aecbbb;--hero-accent:#1e7646;
+--display:"Bricolage Grotesque",ui-serif,Georgia,serif;--body:"Figtree",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--track:-0.03em;--wrap:70rem;--pad:clamp(1.25rem,5vw,2.5rem)}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scrollbar-color:var(--line) var(--paper)}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 var(--body);padding-bottom:6rem;-webkit-font-smoothing:antialiased}
@@ -33,7 +32,8 @@ a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
 .hero.dark{background:var(--band);color:var(--on-band)}
 .hero-grid{display:grid;gap:2.5rem}
 h1{margin:0;font:600 clamp(2.6rem,10vw,5.5rem)/1 var(--display);letter-spacing:var(--track);text-wrap:balance;overflow-wrap:break-word;hyphens:auto;max-width:15ch}
-.kind{margin:1.1rem 0 0;font:italic 400 clamp(1.35rem,4vw,1.9rem)/1.2 var(--display);color:var(--hero-accent);letter-spacing:0}
+.kind{margin:1.1rem 0 0;font:600 clamp(1.35rem,4vw,1.9rem)/1.2 var(--display);color:var(--hero-accent);letter-spacing:var(--track)}
+.kind .i{width:.8em;height:.8em;margin-right:.35em;vertical-align:-.04em;stroke-width:2}
 .where{display:inline-flex;align-items:center;gap:.45rem;margin:.85rem 0 0;font-size:1rem;color:var(--muted)}
 .dark .where,.dark .lede{color:var(--band-muted)}
 .where .i{width:18px;height:18px;color:var(--hero-accent)}
@@ -96,6 +96,8 @@ body{padding-bottom:0;font-size:1.125rem}
 .dock{display:none}
 .hero-grid.has-map{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(2.5rem,5vw,4.5rem);align-items:center}
 .has-map h1{font-size:clamp(2.75rem,5.6vw,5rem)}
+.hero-grid.flipped.has-map{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr)}
+.flipped .place{order:-1}
 .list{display:grid;grid-template-columns:1fr 1fr;column-gap:3rem;border-top:0}
 .list li{border-top:1px solid var(--line);border-bottom:0;padding:1.5rem 0 1.75rem}
 .list.three{grid-template-columns:repeat(3,1fr)}
@@ -111,10 +113,10 @@ body{padding-bottom:0;font-size:1.125rem}
 <body>
 <header class="top"><div class="wrap"><span class="brand"><span class="mark" aria-hidden="true">CH</span><span>Carewell Homoeo Clinic</span></span><span class="tag">Sample preview</span></div></header>
 <main>
-<section class="hero"><div class="wrap hero-grid has-map">
+<section class="hero"><div class="wrap hero-grid has-map flipped">
 <div>
 <h1>Carewell Homoeo Clinic</h1>
-<p class="kind">Homoeopathy clinic in Bengaluru</p>
+<p class="kind"><svg class="i" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z"/><path d="M16 8L2 22"/><path d="M17.5 15H9"/></svg><span>Homoeopathy clinic in Carmelaram</span></p>
 <p class="where"><svg class="i" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>3/1 Sarjapur Main Road, Carmelaram</span></p>
 <p class="lede">Consultations and ongoing care, booked with one call or message.</p>
 <div class="cta"><a class="btn solid" href="tel:+919663122267"><svg class="i" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>Call <span class="num">+91 96631 22267</span></span></a><a class="btn line" href="https://wa.me/919663122267?text=Hi%2C%20I%20found%20you%20online%20and%20would%20like%20to%20know%20more."><svg class="i" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg><span>WhatsApp</span></a></div>
