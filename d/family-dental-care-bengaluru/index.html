@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Family Dental care (sample preview)</title>
+<style>
+:root{--bg:#0c4a50;--ink:#f2fbf9;--accent:#a4e3d6;--soft:#edf6f5;--text:#10292b;
+--serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+--sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--soft);color:var(--text);font:1.0625rem/1.55 var(--sans);padding-bottom:5.5rem}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.hero{position:relative;overflow:hidden;background:var(--bg);color:var(--ink);padding:2.25rem 1.25rem 3rem;min-height:30rem;display:flex;flex-direction:column;justify-content:flex-end}
+.mono{position:absolute;right:-.12em;top:-.18em;font:700 min(62vw,22rem)/1 var(--serif);color:var(--accent);opacity:.12;letter-spacing:-.04em;pointer-events:none;user-select:none}
+.hero>:not(.mono){position:relative}
+.kind{margin:0 0 1rem;font-size:1rem;color:var(--accent);font-weight:600}
+h1{margin:0;font:700 clamp(2.6rem,11vw,5.5rem)/1.02 var(--serif);letter-spacing:-.015em;overflow-wrap:anywhere;max-width:14ch}
+.area{margin:1rem 0 0;font-size:1.25rem}
+.tagline{margin:.75rem 0 0;max-width:30rem;opacity:.9}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3.25rem;padding:.75rem 1.5rem;border-radius:.4rem;font-weight:700;font-size:1.0625rem;text-decoration:none;border:2px solid var(--accent)}
+.btn.call{background:var(--accent);color:var(--bg)}
+.btn.wa{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn:active{transform:translateY(1px)}
+main{max-width:64rem;margin:0 auto;padding:3rem 1.25rem 1rem}
+h2{margin:0 0 1.5rem;font:700 1.75rem/1.2 var(--serif)}
+.services{list-style:none;margin:0;padding:0;display:grid;gap:1.75rem}
+.services li{border-left:.4rem solid var(--bg);padding:.1rem 0 .1rem 1rem}
+h3{margin:0 0 .25rem;font:700 1.25rem/1.25 var(--serif)}
+.services p{margin:0;max-width:26rem}
+.contact{margin-top:3.5rem;padding:1.5rem;background:var(--bg);color:var(--ink);border-radius:.5rem}
+.contact h2{margin-bottom:.5rem}
+.contact p{margin:0}
+.contact .num{font:700 1.75rem/1.3 var(--serif);margin:.25rem 0 0;overflow-wrap:anywhere}
+footer{max-width:64rem;margin:0 auto;padding:2rem 1.25rem;font-size:.9375rem}
+footer p{margin:0;padding-top:1rem;border-top:1px solid var(--bg)}
+.dock{position:fixed;left:0;right:0;bottom:0;display:flex;gap:.75rem;padding:.75rem 1rem calc(.75rem + env(safe-area-inset-bottom));background:var(--bg)}
+.dock .btn{flex:1}
+@media(min-width:48rem){
+body{padding-bottom:0;font-size:1.125rem}
+.hero{min-height:32rem;padding:4rem max(1.25rem,calc((100% - 64rem)/2 + 1.25rem)) 4.5rem}
+.mono{right:max(0px,calc((100% - 64rem)/2 - 2rem))}
+.services{grid-template-columns:repeat(3,1fr);gap:2.5rem}
+.contact{padding:2.5rem}
+.dock{display:none}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="hero">
+<div class="mono" aria-hidden="true">FD</div>
+<p class="kind">Clinic</p>
+<h1>Family Dental care</h1>
+<p class="area">Bengaluru</p>
+<p class="tagline">Book a visit or ask a question without the waiting room.</p>
+<div class="actions"><a class="btn call" href="tel:919886130837">Call now</a><a class="btn wa" href="https://wa.me/919886130837?text=Hi%2C%20I%20found%20you%20online%20and%20would%20like%20to%20know%20more.">WhatsApp</a></div>
+</header>
+<main>
+<section>
+<h2>Services</h2>
+<ul class="services">
+<li><h3>Consultations</h3><p>Walk in or book a time to see the doctor.</p></li>
+<li><h3>Check-ups and follow-ups</h3><p>Routine visits and review appointments.</p></li>
+<li><h3>Tests and advice</h3><p>Guidance on tests, reports and next steps.</p></li>
+</ul>
+</section>
+<section class="contact">
+<h2>Get in touch</h2>
+<p>Call or message to ask a question or book.</p>
+<p class="num">+919886130837</p>
+</section>
+</main>
+<footer><p>Sample preview made by Anurup Mondal. Not the official website.</p></footer>
+<div class="dock"><a class="btn call" href="tel:919886130837">Call now</a><a class="btn wa" href="https://wa.me/919886130837?text=Hi%2C%20I%20found%20you%20online%20and%20would%20like%20to%20know%20more.">WhatsApp</a></div>
+</body>
+</html>
